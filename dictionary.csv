@@ -1,0 +1,48 @@
+﻿file,variable,definition
+city_2016_2025.csv,city_key,"City name in Chinese, national panel identifier"
+city_2016_2025.csv,adcode,Administrative area code (text)
+city_2016_2025.csv,province,Province or equivalent unit in Chinese
+city_2016_2025.csv,year,Calendar year
+city_2016_2025.csv,lst_median,Summer median land surface temperature (degrees Celsius)
+city_2016_2025.csv,lst_p90,Summer 90th percentile of land surface temperature (degrees Celsius)
+city_2016_2025.csv,valid_landsat_obs,"Landsat observation support, aggregated within the city"
+city_2016_2025.csv,green_blue_share,"Combined Dynamic World tree, water, grass and flooded vegetation probability (0 to 1)"
+city_2016_2025.csv,water_share,Dynamic World mean probability (0 to 1): water
+city_2016_2025.csv,tree_share,Dynamic World mean probability (0 to 1): tree
+city_2016_2025.csv,grass_share,Dynamic World mean probability (0 to 1): grass
+city_2016_2025.csv,flooded_veg_share,Dynamic World mean probability (0 to 1): flooded veg
+city_2016_2025.csv,built_share,Dynamic World mean probability (0 to 1): built
+city_2016_2025.csv,summer_mean_temp_c,Summer mean air temperature (degrees Celsius)
+city_2016_2025.csv,summer_precipitation_mm,Summer precipitation (mm)
+city_2016_2025.csv,summer_mean_wind_kmh,"Summer mean wind speed (km/h, source field)"
+city_2016_2025.csv,recipe_id,Remote sensing processing recipe identifier
+grid_2016_2025.csv,city,City name in English (grid panel)
+grid_2016_2025.csv,grid_id,Persistent city-specific identifier of a nominal 1 km grid cell
+grid_2016_2025.csv,year,Calendar year
+grid_2016_2025.csv,lst_median,Summer median land surface temperature (degrees Celsius)
+grid_2016_2025.csv,lst_p90,Summer 90th percentile of land surface temperature (degrees Celsius)
+grid_2016_2025.csv,lst_valid_area_share,Fraction of the cell with LST support
+grid_2016_2025.csv,green_blue_share,"Combined Dynamic World tree, water, grass and flooded vegetation probability (0 to 1)"
+grid_2016_2025.csv,water_share,Dynamic World mean probability (0 to 1): water
+grid_2016_2025.csv,tree_share,Dynamic World mean probability (0 to 1): tree
+grid_2016_2025.csv,grass_share,Dynamic World mean probability (0 to 1): grass
+grid_2016_2025.csv,flooded_veg_share,Dynamic World mean probability (0 to 1): flooded veg
+grid_2016_2025.csv,built_share,Dynamic World mean probability (0 to 1): built
+grid_2016_2025.csv,dw_valid_area_share,Fraction of the cell with Dynamic World support
+grid_2016_2025.csv,cell_area_km2,Cell area within the study area (square kilometres)
+grid_2016_2025.csv,grid_x,Grid column index
+grid_2016_2025.csv,grid_y,Grid row index
+grid_2016_2025.csv,spatial_block,Spatial bootstrap block identifier (5 by 5 grid cells)
+grid_2016_2025.csv,lst_quality_plausible,Source LST plausibility flag (boolean)
+grid_2016_2025.csv,eligible_year,Source observation eligibility flag (boolean)
+carbon_2016_2025.csv,sample,Estimation specification including treatment of 2025 carbon values
+carbon_2016_2025.csv,mediator,City carbon indicator
+carbon_2016_2025.csv,estimand,Coefficient or product of paths in the carbon model
+carbon_2016_2025.csv,estimate,Point estimate for the reported path
+carbon_2016_2025.csv,std_error,Standard error when available
+carbon_2016_2025.csv,p_value,Reported p value when available
+carbon_2016_2025.csv,ci_low,Lower confidence limit when available
+carbon_2016_2025.csv,ci_high,Upper confidence limit when available
+carbon_2016_2025.csv,n,Number of usable observations
+carbon_2016_2025.csv,cities,Number of cities
+carbon_2016_2025.csv,carbon_2025_status,Method used to construct 2025 carbon values
